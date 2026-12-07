@@ -2,7 +2,7 @@
 
 ### Evidence from the Maryland–Pennsylvania Border
 
-*Alistair Benjo · December 2026 · Code and data: [github.com/albenjy/md-minimum-wage](https://github.com/albenjy/md-minimum-wage)*
+*Alistair Benjo · December 2026 · Code and data: [github.com/abenjo-arch/md-minimum-wage](https://github.com/abenjo-arch/md-minimum-wage)*
 
 ---
 
