@@ -1,0 +1,8 @@
+# Raw BLS downloads (large; recreate with R/01_download_data.R)
+data/raw/
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

@@ -1,0 +1,6 @@
+"model","effect_pct","ci_low","ci_high","p_value"
+"Wages",2.3,0.28,4.37,0.041
+"Wages + county trends",5.12,1.71,8.64,0.01
+"Employment",-2.74,-5.78,0.4,0.108
+"Employment + county trends",1.13,-2.12,4.48,0.511
+"Employment, 2022 on",-2.24,-5.29,0.9,0.18

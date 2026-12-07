@@ -1,0 +1,5 @@
+"model","effect_pct","ci_low","ci_high","p_value"
+"Finance wages",-1.07,-6.29,4.43,0.701
+"Finance wages + county trends",-2.75,-7.85,2.64,0.327
+"Finance employment",-11.66,-18.32,-4.46,0.007
+"Finance employment + county trends",1.01,-6.66,9.32,0.806
